@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemple de site photographe et de diagnostic ciblé à 150 € : galerie, services, téléphone, formulaire, lecture du parcours d’appel et de devis. Démonstration EVLE-Création.">
+  <title>Photographe à Bordeaux — exemple de diagnostic | EVLE-Création</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau-demo">
+    Exemple de site photographe et de diagnostic ciblé, réalisé par EVLE-Création.
+    Ce n’est pas le site d’un client réel.
+    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
+  </p>
+
+  <header class="entete">
+    <div class="entete__inner">
+      <a class="marque" href="#contenu">
+        <span class="marque__nom">Atelier Photo</span>
+        <span class="marque__metier">Photographe · Bordeaux</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#galerie">Galerie</a>
+        <a href="#services">Services</a>
+        <a href="#diagnostic">Diagnostic</a>
+        <a href="#devis">Devis</a>
+      </nav>
+      <a class="btn-appel" href="tel:+33746196409">
+        Appeler le 07 46 19 64 09
+      </a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-principal">
+      <p class="hero__surtitre">Photographe · diagnostic ciblé</p>
+      <h1 id="titre-principal">Un site photographe, lu pour voir ce qui bloque l’appel ou le devis</h1>
+      <p class="hero__texte">
+        Le visiteur voit la galerie, les services, puis appelle ou demande un devis.
+        Le diagnostic ciblé sert à voir ce qui empêche ce parcours.
+      </p>
+      <dl class="hero__infos">
+        <div>
+          <dt>Métier</dt>
+          <dd>Photographe</dd>
+        </div>
+        <div>
+          <dt>Ville</dt>
+          <dd>Bordeaux</dd>
+        </div>
+        <div>
+          <dt>Offre</dt>
+          <dd>Diagnostic 150 €</dd>
+        </div>
+      </dl>
+      <div class="hero__actions">
+        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
+        <a class="btn-secondaire" href="#devis">Demander un devis</a>
+      </div>
+    </section>
+
+    <section class="section" id="activite" aria-labelledby="titre-activite">
+      <h2 id="titre-activite">Le photographe</h2>
+      <p class="section__intro">
+        Cet exemple présente un photographe à Bordeaux.
+        Aucune adresse de rue n’est publiée.
+        Pour un shooting, une retouche ou un album, le visiteur appelle ou écrit.
+      </p>
+      <img class="photo-large" src="./images/camera.webp" alt="Appareil photo, image d’exemple" width="374" height="329">
+    </section>
+
+    <section class="section section--fond" id="galerie" aria-labelledby="titre-galerie">
+      <h2 id="titre-galerie">Galerie</h2>
+      <p class="section__intro">Quelques images d’exemple, reprises du projet photographe. Aucun avis client n’est affiché.</p>
+      <ul class="galerie">
+        <li><img src="./images/portrait.webp" alt="Portrait, image d’exemple" width="220" height="220"></li>
+        <li><img src="./images/mariage.webp" alt="Mariage, image d’exemple" width="220" height="220"></li>
+        <li><img src="./images/concert.webp" alt="Concert, image d’exemple" width="220" height="220"></li>
+        <li><img src="./images/entreprise.webp" alt="Portrait en entreprise, image d’exemple" width="220" height="220"></li>
+      </ul>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="titre-services">
+      <h2 id="titre-services">Services</h2>
+      <ul class="cartes">
+        <li class="carte">
+          <h3>Shooting photo</h3>
+          <p>Séance photo, après un premier échange. Le tarif se confirme au devis.</p>
+        </li>
+        <li class="carte">
+          <h3>Retouche photo</h3>
+          <p>Retouche d’images déjà prises, selon la demande décrite.</p>
+        </li>
+        <li class="carte">
+          <h3>Album photos</h3>
+          <p>Album personnalisé, après devis.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section--fond" id="diagnostic" aria-labelledby="titre-diagnostic">
+      <h2 id="titre-diagnostic">Diagnostic ciblé — 150 €</h2>
+      <p>Le diagnostic sert à voir ce qui bloque les appels et les devis, puis à en parler.</p>
+      <h3>Inclus</h3>
+      <ul class="liste">
+        <li>Lecture du parcours : appel, devis, réservation ou vente.</li>
+        <li>Contrôle des accès, des formulaires et du HTTPS.</li>
+        <li>Liste claire des corrections.</li>
+        <li>Échange pour ouvrir le contact.</li>
+      </ul>
+      <h3>Non inclus</h3>
+      <ul class="liste">
+        <li>Les corrections elles-mêmes, chiffrées ensuite.</li>
+        <li>La refonte du site.</li>
+        <li>Toute promesse de sécurité absolue.</li>
+      </ul>
+      <p>Sur cet exemple, le téléphone 07 46 19 64 09 et le formulaire de devis restent le moyen d’ouvrir le contact.</p>
+    </section>
+
+    <section class="section" id="devis" aria-labelledby="titre-devis">
+      <h2 id="titre-devis">Demande de devis</h2>
+      <p class="section__intro">
+        Décrivez la séance ou le diagnostic souhaité. Vous pouvez aussi appeler le
+        <a href="tel:+33746196409">07 46 19 64 09</a>.
+      </p>
+
+      <form class="formulaire" id="formulaire-devis" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+          <p class="erreur" id="erreur-nom" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+          <p class="erreur" id="erreur-telephone" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="erreur" id="erreur-email" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="demande">Demande</label>
+          <select id="demande" name="demande" required>
+            <option value="">Choisir une demande</option>
+            <option>Shooting photo</option>
+            <option>Retouche photo</option>
+            <option>Album photos</option>
+            <option>Diagnostic ciblé 150 €</option>
+          </select>
+          <p class="erreur" id="erreur-demande" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="erreur" id="erreur-message" hidden></p>
+        </div>
+        <button class="btn-appel btn-appel--large" type="submit">Envoyer la demande</button>
+        <p class="formulaire__note">
+          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
+        </p>
+        <p class="succes" id="message-succes" hidden>
+          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
+        </p>
+        <p class="erreur" id="message-envoi" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><strong>EVLE-Création</strong> — diagnostic ciblé 150 €</p>
+    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
+    <p class="pied__mention">Exemple de démonstration. Aucun avis client n’est affiché. Aucune adresse de rue n’est publiée.</p>
+  </footer>
+
+  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
+
+  <script src="./script.js"></script>
+</body>
+</html>
