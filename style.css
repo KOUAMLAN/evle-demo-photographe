@@ -1,0 +1,24 @@
+@import url("./innovation.css");
+:root {
+  --bg: #111111;
+  --ink: #f4f0ea;
+  --muted: #c2b8ad;
+  --card: #1b1b1b;
+  --accent: #e7c7a1;
+  --accent-ink: #1a140f;
+  --line: rgba(244, 240, 234, 0.14);
+}
+.choix button, .puce, .btn, .formulaire input, .formulaire textarea, .formulaire select {
+  background: #242424;
+  color: var(--ink);
+}
+.tel-lien { background: var(--accent); color: #1a140f !important; }
+.galerie {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.galerie img { width: 100%; height: 180px; object-fit: cover; border-radius: 14px; }
+@media (max-width: 800px) {
+  .galerie { grid-template-columns: 1fr 1fr; }
+}
